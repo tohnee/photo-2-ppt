@@ -1,7 +1,7 @@
 ---
 name: photo-to-html
 description: "Reconstruct a presentation slide from a photo as a pixel-faithful, self-contained HTML file (vector text + inline SVG diagrams + optional embedded raster crops). Use this skill whenever a user uploads a photo of a slide (projector screen, conference TV, monitor, PDF screenshot) and wants a high-fidelity / lossless / archival reconstruction in HTML — including phrasing like '像素级重建', '高精度还原', 'HTML无损保存', 'rebuild this slide as HTML', 'vectorize this slide photo', or 'archive this conference slide'. Also use when the user wants a web-viewable, zoomable, text-searchable version of a slide rather than an editable .pptx (for .pptx output, use photo-to-pptx instead; the extraction and analysis stages are shared). Handles perspective correction, color sampling, math notation, technical diagram redraw as SVG, and screenshot-based verification."
-license: Proprietary
+license: MITNC-1.0 (see LICENSE for scope)
 ---
 
 # Photo-to-HTML Slide Reconstruction
